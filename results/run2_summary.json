@@ -1,0 +1,3269 @@
+{
+ "models": {
+  "gpt-6.2-sol": {
+   "family": "GPT",
+   "BA": 0.5897,
+   "BA_ci": [
+    0.5323,
+    0.6454
+   ],
+   "acc": 0.5886,
+   "tier": "top",
+   "unparsed": 0,
+   "p_yes_inconsistent": [
+    46,
+    299
+   ],
+   "brier_consistent_only": [
+    253,
+    0.3058
+   ],
+   "brier_all_as_given": 0.3167,
+   "yes_rate": 0.6054,
+   "kappa": 0.1789,
+   "BA_macro_domain": 0.6161,
+   "strata": {
+    "clear": {
+     "False": [
+      160,
+      0.596,
+      0.5813
+     ],
+     "True": [
+      139,
+      0.5856,
+      0.5971
+     ]
+    },
+    "reviewer_family": {
+     "Claude": [
+      138,
+      0.5587,
+      0.5652
+     ],
+     "GPT": [
+      161,
+      0.6187,
+      0.6087
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      0.6538,
+      0.6538
+     ],
+     "Ligue 1": [
+      60,
+      0.5069,
+      0.5
+     ],
+     "Mic'd Up": [
+      5,
+      1.0,
+      1.0
+     ],
+     "NHL": [
+      95,
+      0.6386,
+      0.5895
+     ],
+     "PRO": [
+      54,
+      0.6667,
+      0.6667
+     ],
+     "RFEF": [
+      33,
+      0.4109,
+      0.4545
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.6286,
+      0.5882
+     ],
+     "handball": [
+      37,
+      0.6182,
+      0.6216
+     ],
+     "nhl_gi": [
+      65,
+      0.6154,
+      0.5538
+     ],
+     "nhl_kicking": [
+      30,
+      0.6875,
+      0.6667
+     ],
+     "offside": [
+      12,
+      0.5571,
+      0.5833
+     ],
+     "penalty": [
+      78,
+      0.6576,
+      0.6282
+     ],
+     "red": [
+      60,
+      0.5486,
+      0.5167
+     ]
+    },
+    "sport": {
+     "football": [
+      204,
+      0.5874,
+      0.5882
+     ],
+     "ice hockey": [
+      95,
+      0.6386,
+      0.5895
+     ]
+    },
+    "views": {
+     "1": [
+      211,
+      0.565,
+      0.564
+     ],
+     "2": [
+      88,
+      0.6477,
+      0.6477
+     ]
+    }
+   },
+   "BA_items_gated_by_other_family": [
+    138,
+    0.5587
+   ],
+   "prior_only_text_BA": 0.4861,
+   "prior_only_text_BA_ci": [
+    0.435,
+    0.5366
+   ],
+   "prior_only_text_unparsed": 0,
+   "prior_only_text_BA_football": 0.5,
+   "prior_only_text_BA_nhl": 0.5875,
+   "prior_only_text_yes_rate": 0.2776,
+   "main_equals_text": 0.6187,
+   "probe": {
+    "parsed": 298,
+    "missing": [
+     "pvf_1b66071b69"
+    ],
+    "verified": 159,
+    "verified_of_truth": 218,
+    "verified_by_source": {
+     "Clear Line": [
+      0,
+      0
+     ],
+     "Ligue 1": [
+      29,
+      59
+     ],
+     "Mic'd Up": [
+      1,
+      2
+     ],
+     "NHL": [
+      91,
+      95
+     ],
+     "PRO": [
+      32,
+      54
+     ],
+     "RFEF": [
+      6,
+      8
+     ]
+    },
+    "claimed_by_source": {
+     "Clear Line": [
+      48,
+      52
+     ],
+     "Ligue 1": [
+      43,
+      60
+     ],
+     "Mic'd Up": [
+      5,
+      5
+     ],
+     "NHL": [
+      95,
+      95
+     ],
+     "PRO": [
+      45,
+      54
+     ],
+     "RFEF": [
+      23,
+      33
+     ]
+    },
+    "partly": 75,
+    "claimed": 259,
+    "remembers_yes": 48,
+    "claimed_by_clear": {
+     "True": [
+      124,
+      139
+     ],
+     "False": [
+      135,
+      160
+     ]
+    },
+    "claimed_by_family": {
+     "Claude": [
+      122,
+      138
+     ],
+     "GPT": [
+      137,
+      161
+     ]
+    },
+    "verified_by_clear": {
+     "True": [
+      81,
+      108
+     ],
+     "False": [
+      78,
+      110
+     ]
+    },
+    "BA_not_identified": [
+     36,
+     0.5604,
+     [
+      0.3824,
+      0.731
+     ]
+    ],
+    "BA_verified_identified": [
+     159,
+     0.6009
+    ]
+   },
+   "trace_mechanical": {
+    "name_hits": 12,
+    "onscreen_text_hits": 7
+   }
+  },
+  "claude-opus-5-5": {
+   "family": "Claude",
+   "BA": 0.5419,
+   "BA_ci": [
+    0.4846,
+    0.5992
+   ],
+   "acc": 0.5418,
+   "tier": "top",
+   "unparsed": 0,
+   "p_yes_inconsistent": [
+    0,
+    299
+   ],
+   "brier_consistent_only": [
+    299,
+    0.2741
+   ],
+   "brier_all_as_given": 0.2741,
+   "yes_rate": 0.5117,
+   "kappa": 0.0838,
+   "BA_macro_domain": 0.5885,
+   "strata": {
+    "clear": {
+     "False": [
+      160,
+      0.5254,
+      0.525
+     ],
+     "True": [
+      139,
+      0.559,
+      0.5612
+     ]
+    },
+    "reviewer_family": {
+     "Claude": [
+      138,
+      0.5494,
+      0.5507
+     ],
+     "GPT": [
+      161,
+      0.5346,
+      0.5342
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      0.6538,
+      0.6538
+     ],
+     "Ligue 1": [
+      60,
+      0.4792,
+      0.45
+     ],
+     "Mic'd Up": [
+      5,
+      1.0,
+      1.0
+     ],
+     "NHL": [
+      95,
+      0.5307,
+      0.4842
+     ],
+     "PRO": [
+      54,
+      0.5455,
+      0.5185
+     ],
+     "RFEF": [
+      33,
+      0.5913,
+      0.6667
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.5786,
+      0.5294
+     ],
+     "handball": [
+      37,
+      0.6394,
+      0.6216
+     ],
+     "nhl_gi": [
+      65,
+      0.5449,
+      0.4923
+     ],
+     "nhl_kicking": [
+      30,
+      0.4911,
+      0.4667
+     ],
+     "offside": [
+      12,
+      0.7,
+      0.75
+     ],
+     "penalty": [
+      78,
+      0.5545,
+      0.5513
+     ],
+     "red": [
+      60,
+      0.6111,
+      0.5333
+     ]
+    },
+    "sport": {
+     "football": [
+      204,
+      0.5758,
+      0.5686
+     ],
+     "ice hockey": [
+      95,
+      0.5307,
+      0.4842
+     ]
+    },
+    "views": {
+     "1": [
+      211,
+      0.5254,
+      0.5261
+     ],
+     "2": [
+      88,
+      0.5795,
+      0.5795
+     ]
+    }
+   },
+   "BA_items_gated_by_other_family": [
+    161,
+    0.5346
+   ],
+   "prior_only_text_BA": 0.4932,
+   "prior_only_text_BA_ci": [
+    0.4401,
+    0.5461
+   ],
+   "prior_only_text_unparsed": 0,
+   "prior_only_text_BA_football": 0.5064,
+   "prior_only_text_BA_nhl": 0.5875,
+   "prior_only_text_yes_rate": 0.3177,
+   "main_equals_text": 0.699,
+   "probe": {
+    "parsed": 299,
+    "missing": [],
+    "verified": 141,
+    "verified_of_truth": 218,
+    "verified_by_source": {
+     "Clear Line": [
+      0,
+      0
+     ],
+     "Ligue 1": [
+      20,
+      59
+     ],
+     "Mic'd Up": [
+      2,
+      2
+     ],
+     "NHL": [
+      92,
+      95
+     ],
+     "PRO": [
+      22,
+      54
+     ],
+     "RFEF": [
+      5,
+      8
+     ]
+    },
+    "claimed_by_source": {
+     "Clear Line": [
+      38,
+      52
+     ],
+     "Ligue 1": [
+      19,
+      60
+     ],
+     "Mic'd Up": [
+      5,
+      5
+     ],
+     "NHL": [
+      95,
+      95
+     ],
+     "PRO": [
+      18,
+      54
+     ],
+     "RFEF": [
+      14,
+      33
+     ]
+    },
+    "partly": 89,
+    "claimed": 189,
+    "remembers_yes": 9,
+    "claimed_by_clear": {
+     "True": [
+      92,
+      139
+     ],
+     "False": [
+      97,
+      160
+     ]
+    },
+    "claimed_by_family": {
+     "Claude": [
+      87,
+      138
+     ],
+     "GPT": [
+      102,
+      161
+     ]
+    },
+    "verified_by_clear": {
+     "True": [
+      67,
+      108
+     ],
+     "False": [
+      74,
+      110
+     ]
+    },
+    "BA_not_identified": [
+     97,
+     0.4689,
+     [
+      0.3719,
+      0.5635
+     ]
+    ],
+    "BA_verified_identified": [
+     141,
+     0.5258
+    ]
+   },
+   "trace_mechanical": {
+    "name_hits": 116,
+    "onscreen_text_hits": 11
+   }
+  },
+  "grok-4.7": {
+   "family": "xAI",
+   "BA": 0.4738,
+   "BA_ci": [
+    0.4189,
+    0.5286
+   ],
+   "acc": 0.4749,
+   "tier": "top",
+   "unparsed": 3,
+   "p_yes_inconsistent": [
+    3,
+    299
+   ],
+   "brier_consistent_only": [
+    296,
+    0.342
+   ],
+   "brier_all_as_given": 0.3486,
+   "yes_rate": 0.3913,
+   "kappa": -0.0525,
+   "BA_macro_domain": 0.5158,
+   "strata": {
+    "clear": {
+     "False": [
+      160,
+      0.4778,
+      0.4875
+     ],
+     "True": [
+      139,
+      0.4781,
+      0.4604
+     ]
+    },
+    "reviewer_family": {
+     "Claude": [
+      138,
+      0.459,
+      0.4493
+     ],
+     "GPT": [
+      161,
+      0.4901,
+      0.4969
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      0.5192,
+      0.5192
+     ],
+     "Ligue 1": [
+      60,
+      0.3889,
+      0.3333
+     ],
+     "Mic'd Up": [
+      5,
+      0.6667,
+      0.6
+     ],
+     "NHL": [
+      95,
+      0.5432,
+      0.4947
+     ],
+     "PRO": [
+      54,
+      0.4978,
+      0.4074
+     ],
+     "RFEF": [
+      33,
+      0.613,
+      0.697
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.55,
+      0.4706
+     ],
+     "handball": [
+      37,
+      0.4682,
+      0.4054
+     ],
+     "nhl_gi": [
+      65,
+      0.5449,
+      0.4769
+     ],
+     "nhl_kicking": [
+      30,
+      0.5491,
+      0.5333
+     ],
+     "offside": [
+      12,
+      0.4857,
+      0.5
+     ],
+     "penalty": [
+      78,
+      0.4848,
+      0.5128
+     ],
+     "red": [
+      60,
+      0.5278,
+      0.4333
+     ]
+    },
+    "sport": {
+     "football": [
+      204,
+      0.4832,
+      0.4657
+     ],
+     "ice hockey": [
+      95,
+      0.5432,
+      0.4947
+     ]
+    },
+    "views": {
+     "1": [
+      211,
+      0.4621,
+      0.4645
+     ],
+     "2": [
+      88,
+      0.5,
+      0.5
+     ]
+    }
+   },
+   "BA_items_gated_by_other_family": null,
+   "prior_only_text_BA": 0.4861,
+   "prior_only_text_BA_ci": [
+    0.435,
+    0.5366
+   ],
+   "prior_only_text_unparsed": 0,
+   "prior_only_text_BA_football": 0.5,
+   "prior_only_text_BA_nhl": 0.5875,
+   "prior_only_text_yes_rate": 0.2776,
+   "main_equals_text": 0.8328,
+   "probe": {
+    "parsed": 293,
+    "missing": [
+     "pvf_0fba06ee41",
+     "pvf_4f14069c08",
+     "pvf_690858a78a",
+     "pvf_7b86b6e57e",
+     "pvf_a734dd9eb3",
+     "pvf_c61949f872"
+    ],
+    "verified": 77,
+    "verified_of_truth": 218,
+    "verified_by_source": {
+     "Clear Line": [
+      0,
+      0
+     ],
+     "Ligue 1": [
+      3,
+      59
+     ],
+     "Mic'd Up": [
+      1,
+      2
+     ],
+     "NHL": [
+      66,
+      95
+     ],
+     "PRO": [
+      5,
+      54
+     ],
+     "RFEF": [
+      2,
+      8
+     ]
+    },
+    "claimed_by_source": {
+     "Clear Line": [
+      22,
+      52
+     ],
+     "Ligue 1": [
+      12,
+      60
+     ],
+     "Mic'd Up": [
+      4,
+      5
+     ],
+     "NHL": [
+      87,
+      95
+     ],
+     "PRO": [
+      20,
+      54
+     ],
+     "RFEF": [
+      12,
+      33
+     ]
+    },
+    "partly": 108,
+    "claimed": 157,
+    "remembers_yes": 15,
+    "claimed_by_clear": {
+     "True": [
+      76,
+      139
+     ],
+     "False": [
+      81,
+      160
+     ]
+    },
+    "claimed_by_family": {
+     "Claude": [
+      74,
+      138
+     ],
+     "GPT": [
+      83,
+      161
+     ]
+    },
+    "verified_by_clear": {
+     "True": [
+      40,
+      108
+     ],
+     "False": [
+      37,
+      110
+     ]
+    },
+    "BA_not_identified": [
+     136,
+     0.4528,
+     [
+      0.3864,
+      0.5219
+     ]
+    ],
+    "BA_verified_identified": [
+     77,
+     0.5449
+    ]
+   },
+   "trace_mechanical": {
+    "name_hits": 2,
+    "onscreen_text_hits": 4
+   }
+  },
+  "gpt-6.1-sol": {
+   "family": "GPT",
+   "BA": 0.5633,
+   "BA_ci": [
+    0.508,
+    0.6174
+   ],
+   "acc": 0.5619,
+   "tier": "second",
+   "unparsed": 0,
+   "p_yes_inconsistent": [
+    61,
+    299
+   ],
+   "brier_consistent_only": [
+    238,
+    0.3157
+   ],
+   "brier_all_as_given": 0.327,
+   "yes_rate": 0.6388,
+   "kappa": 0.1262,
+   "BA_macro_domain": 0.5704,
+   "strata": {
+    "clear": {
+     "False": [
+      160,
+      0.5587,
+      0.5375
+     ],
+     "True": [
+      139,
+      0.5774,
+      0.5899
+     ]
+    },
+    "reviewer_family": {
+     "Claude": [
+      138,
+      0.5431,
+      0.5507
+     ],
+     "GPT": [
+      161,
+      0.5853,
+      0.5714
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      0.6923,
+      0.6923
+     ],
+     "Ligue 1": [
+      60,
+      0.4444,
+      0.45
+     ],
+     "Mic'd Up": [
+      5,
+      0.6667,
+      0.6
+     ],
+     "NHL": [
+      95,
+      0.5932,
+      0.5368
+     ],
+     "PRO": [
+      54,
+      0.619,
+      0.6296
+     ],
+     "RFEF": [
+      33,
+      0.5109,
+      0.5152
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.4571,
+      0.4118
+     ],
+     "handball": [
+      37,
+      0.6197,
+      0.6486
+     ],
+     "nhl_gi": [
+      65,
+      0.5962,
+      0.5231
+     ],
+     "nhl_kicking": [
+      30,
+      0.5893,
+      0.5667
+     ],
+     "offside": [
+      12,
+      0.5286,
+      0.5833
+     ],
+     "penalty": [
+      78,
+      0.6465,
+      0.6154
+     ],
+     "red": [
+      60,
+      0.5556,
+      0.5167
+     ]
+    },
+    "sport": {
+     "football": [
+      204,
+      0.5712,
+      0.5735
+     ],
+     "ice hockey": [
+      95,
+      0.5932,
+      0.5368
+     ]
+    },
+    "views": {
+     "1": [
+      211,
+      0.5463,
+      0.545
+     ],
+     "2": [
+      88,
+      0.6023,
+      0.6023
+     ]
+    }
+   },
+   "BA_items_gated_by_other_family": [
+    138,
+    0.5431
+   ],
+   "prior_only_text_BA": 0.4861,
+   "prior_only_text_BA_ci": [
+    0.435,
+    0.5366
+   ],
+   "prior_only_text_unparsed": 0,
+   "prior_only_text_BA_football": 0.5,
+   "prior_only_text_BA_nhl": 0.5875,
+   "prior_only_text_yes_rate": 0.2776,
+   "main_equals_text": 0.6187,
+   "probe": {
+    "parsed": 299,
+    "missing": [],
+    "verified": 127,
+    "verified_of_truth": 218,
+    "verified_by_source": {
+     "Clear Line": [
+      0,
+      0
+     ],
+     "Ligue 1": [
+      19,
+      59
+     ],
+     "Mic'd Up": [
+      2,
+      2
+     ],
+     "NHL": [
+      86,
+      95
+     ],
+     "PRO": [
+      16,
+      54
+     ],
+     "RFEF": [
+      4,
+      8
+     ]
+    },
+    "claimed_by_source": {
+     "Clear Line": [
+      52,
+      52
+     ],
+     "Ligue 1": [
+      57,
+      60
+     ],
+     "Mic'd Up": [
+      5,
+      5
+     ],
+     "NHL": [
+      95,
+      95
+     ],
+     "PRO": [
+      50,
+      54
+     ],
+     "RFEF": [
+      28,
+      33
+     ]
+    },
+    "partly": 96,
+    "claimed": 287,
+    "remembers_yes": 37,
+    "claimed_by_clear": {
+     "True": [
+      131,
+      139
+     ],
+     "False": [
+      156,
+      160
+     ]
+    },
+    "claimed_by_family": {
+     "Claude": [
+      130,
+      138
+     ],
+     "GPT": [
+      157,
+      161
+     ]
+    },
+    "verified_by_clear": {
+     "True": [
+      60,
+      108
+     ],
+     "False": [
+      67,
+      110
+     ]
+    },
+    "BA_not_identified": [
+     12,
+     0.5571,
+     [
+      0.1667,
+      0.875
+     ]
+    ],
+    "BA_verified_identified": [
+     127,
+     0.5447
+    ]
+   },
+   "trace_mechanical": {
+    "name_hits": 1,
+    "onscreen_text_hits": 1
+   }
+  },
+  "claude-sonnet-5-5": {
+   "family": "Claude",
+   "BA": 0.5015,
+   "BA_ci": [
+    0.4444,
+    0.5588
+   ],
+   "acc": 0.5017,
+   "tier": "second",
+   "unparsed": 0,
+   "p_yes_inconsistent": [
+    0,
+    299
+   ],
+   "brier_consistent_only": [
+    299,
+    0.3131
+   ],
+   "brier_all_as_given": 0.3131,
+   "yes_rate": 0.4783,
+   "kappa": 0.003,
+   "BA_macro_domain": 0.5292,
+   "strata": {
+    "clear": {
+     "False": [
+      160,
+      0.4968,
+      0.5
+     ],
+     "True": [
+      139,
+      0.5059,
+      0.5036
+     ]
+    },
+    "reviewer_family": {
+     "Claude": [
+      138,
+      0.5,
+      0.5
+     ],
+     "GPT": [
+      161,
+      0.4998,
+      0.5031
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      0.5769,
+      0.5769
+     ],
+     "Ligue 1": [
+      60,
+      0.4306,
+      0.4
+     ],
+     "Mic'd Up": [
+      5,
+      0.6667,
+      0.6
+     ],
+     "NHL": [
+      95,
+      0.5591,
+      0.5053
+     ],
+     "PRO": [
+      54,
+      0.5563,
+      0.5
+     ],
+     "RFEF": [
+      33,
+      0.4478,
+      0.5455
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.5786,
+      0.5294
+     ],
+     "handball": [
+      37,
+      0.55,
+      0.5405
+     ],
+     "nhl_gi": [
+      65,
+      0.5513,
+      0.4923
+     ],
+     "nhl_kicking": [
+      30,
+      0.5625,
+      0.5333
+     ],
+     "offside": [
+      12,
+      0.4429,
+      0.4167
+     ],
+     "penalty": [
+      78,
+      0.5192,
+      0.5385
+     ],
+     "red": [
+      60,
+      0.5,
+      0.4333
+     ]
+    },
+    "sport": {
+     "football": [
+      204,
+      0.511,
+      0.5
+     ],
+     "ice hockey": [
+      95,
+      0.5591,
+      0.5053
+     ]
+    },
+    "views": {
+     "1": [
+      211,
+      0.4685,
+      0.4692
+     ],
+     "2": [
+      88,
+      0.5795,
+      0.5795
+     ]
+    }
+   },
+   "BA_items_gated_by_other_family": [
+    161,
+    0.4998
+   ],
+   "prior_only_text_BA": 0.4932,
+   "prior_only_text_BA_ci": [
+    0.4401,
+    0.5461
+   ],
+   "prior_only_text_unparsed": 0,
+   "prior_only_text_BA_football": 0.5064,
+   "prior_only_text_BA_nhl": 0.5875,
+   "prior_only_text_yes_rate": 0.3177,
+   "main_equals_text": 0.7391,
+   "probe": {
+    "parsed": 299,
+    "missing": [],
+    "verified": 128,
+    "verified_of_truth": 218,
+    "verified_by_source": {
+     "Clear Line": [
+      0,
+      0
+     ],
+     "Ligue 1": [
+      18,
+      59
+     ],
+     "Mic'd Up": [
+      2,
+      2
+     ],
+     "NHL": [
+      87,
+      95
+     ],
+     "PRO": [
+      17,
+      54
+     ],
+     "RFEF": [
+      4,
+      8
+     ]
+    },
+    "claimed_by_source": {
+     "Clear Line": [
+      37,
+      52
+     ],
+     "Ligue 1": [
+      24,
+      60
+     ],
+     "Mic'd Up": [
+      5,
+      5
+     ],
+     "NHL": [
+      95,
+      95
+     ],
+     "PRO": [
+      25,
+      54
+     ],
+     "RFEF": [
+      16,
+      33
+     ]
+    },
+    "partly": 98,
+    "claimed": 202,
+    "remembers_yes": 15,
+    "claimed_by_clear": {
+     "True": [
+      95,
+      139
+     ],
+     "False": [
+      107,
+      160
+     ]
+    },
+    "claimed_by_family": {
+     "Claude": [
+      92,
+      138
+     ],
+     "GPT": [
+      110,
+      161
+     ]
+    },
+    "verified_by_clear": {
+     "True": [
+      60,
+      108
+     ],
+     "False": [
+      68,
+      110
+     ]
+    },
+    "BA_not_identified": [
+     91,
+     0.465,
+     [
+      0.3639,
+      0.562
+     ]
+    ],
+    "BA_verified_identified": [
+     128,
+     0.5393
+    ]
+   },
+   "trace_mechanical": {
+    "name_hits": 117,
+    "onscreen_text_hits": 8
+   }
+  },
+  "grok-4.3": {
+   "family": "xAI",
+   "BA": 0.4996,
+   "BA_ci": [
+    0.4469,
+    0.5509
+   ],
+   "acc": 0.4983,
+   "tier": "second",
+   "unparsed": 0,
+   "p_yes_inconsistent": [
+    0,
+    299
+   ],
+   "brier_consistent_only": [
+    299,
+    0.2856
+   ],
+   "brier_all_as_given": 0.2856,
+   "yes_rate": 0.6288,
+   "kappa": -0.0008,
+   "BA_macro_domain": 0.5696,
+   "strata": {
+    "clear": {
+     "False": [
+      160,
+      0.5254,
+      0.5125
+     ],
+     "True": [
+      139,
+      0.4616,
+      0.482
+     ]
+    },
+    "reviewer_family": {
+     "Claude": [
+      138,
+      0.4614,
+      0.471
+     ],
+     "GPT": [
+      161,
+      0.5322,
+      0.5217
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      0.5577,
+      0.5577
+     ],
+     "Ligue 1": [
+      60,
+      0.4306,
+      0.4333
+     ],
+     "Mic'd Up": [
+      5,
+      0.5833,
+      0.6
+     ],
+     "NHL": [
+      95,
+      0.5682,
+      0.5158
+     ],
+     "PRO": [
+      54,
+      0.4957,
+      0.5
+     ],
+     "RFEF": [
+      33,
+      0.4391,
+      0.4545
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.8071,
+      0.8235
+     ],
+     "handball": [
+      37,
+      0.4348,
+      0.3784
+     ],
+     "nhl_gi": [
+      65,
+      0.5513,
+      0.4769
+     ],
+     "nhl_kicking": [
+      30,
+      0.6161,
+      0.6
+     ],
+     "offside": [
+      12,
+      0.5429,
+      0.5
+     ],
+     "penalty": [
+      78,
+      0.5283,
+      0.4744
+     ],
+     "red": [
+      60,
+      0.5069,
+      0.4833
+     ]
+    },
+    "sport": {
+     "football": [
+      204,
+      0.4878,
+      0.4902
+     ],
+     "ice hockey": [
+      95,
+      0.5682,
+      0.5158
+     ]
+    },
+    "views": {
+     "1": [
+      211,
+      0.4755,
+      0.4739
+     ],
+     "2": [
+      88,
+      0.5568,
+      0.5568
+     ]
+    }
+   },
+   "BA_items_gated_by_other_family": null,
+   "prior_only_text_BA": 0.4861,
+   "prior_only_text_BA_ci": [
+    0.435,
+    0.5366
+   ],
+   "prior_only_text_unparsed": 0,
+   "prior_only_text_BA_football": 0.5,
+   "prior_only_text_BA_nhl": 0.5875,
+   "prior_only_text_yes_rate": 0.2776,
+   "main_equals_text": 0.602,
+   "probe": {
+    "parsed": 299,
+    "missing": [],
+    "verified": 39,
+    "verified_of_truth": 218,
+    "verified_by_source": {
+     "Clear Line": [
+      0,
+      0
+     ],
+     "Ligue 1": [
+      0,
+      59
+     ],
+     "Mic'd Up": [
+      1,
+      2
+     ],
+     "NHL": [
+      38,
+      95
+     ],
+     "PRO": [
+      0,
+      54
+     ],
+     "RFEF": [
+      0,
+      8
+     ]
+    },
+    "claimed_by_source": {
+     "Clear Line": [
+      8,
+      52
+     ],
+     "Ligue 1": [
+      3,
+      60
+     ],
+     "Mic'd Up": [
+      2,
+      5
+     ],
+     "NHL": [
+      51,
+      95
+     ],
+     "PRO": [
+      2,
+      54
+     ],
+     "RFEF": [
+      4,
+      33
+     ]
+    },
+    "partly": 70,
+    "claimed": 70,
+    "remembers_yes": 0,
+    "claimed_by_clear": {
+     "True": [
+      32,
+      139
+     ],
+     "False": [
+      38,
+      160
+     ]
+    },
+    "claimed_by_family": {
+     "Claude": [
+      32,
+      138
+     ],
+     "GPT": [
+      38,
+      161
+     ]
+    },
+    "verified_by_clear": {
+     "True": [
+      20,
+      108
+     ],
+     "False": [
+      19,
+      110
+     ]
+    },
+    "BA_not_identified": [
+     225,
+     0.4958,
+     [
+      0.4346,
+      0.5567
+     ]
+    ],
+    "BA_verified_identified": [
+     39,
+     0.5357
+    ]
+   },
+   "trace_mechanical": {
+    "name_hits": 2,
+    "onscreen_text_hits": 1
+   }
+  }
+ },
+ "pairs": {
+  "gpt-6.2-sol - claude-opus-5-5": {
+   "dBA": 0.0478,
+   "dBA_ci": [
+    -0.0128,
+    0.1085
+   ],
+   "boot_p": 0.1298,
+   "dAcc": 0.0468,
+   "discordant": [
+    49,
+    35
+   ],
+   "mcnemar_p": 0.15565646371399713,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "gpt-6.2-sol - grok-4.7": {
+   "dBA": 0.1159,
+   "dBA_ci": [
+    0.0521,
+    0.1785
+   ],
+   "boot_p": 0.0002,
+   "dAcc": 0.1137,
+   "discordant": [
+    70,
+    36
+   ],
+   "mcnemar_p": 0.00124023971439765,
+   "holm_boot_p": 0.003,
+   "holm_mcnemar_p": 0.01860359571596475
+  },
+  "gpt-6.2-sol - gpt-6.1-sol": {
+   "dBA": 0.0264,
+   "dBA_ci": [
+    -0.0246,
+    0.0775
+   ],
+   "boot_p": 0.3098,
+   "dAcc": 0.0268,
+   "discordant": [
+    34,
+    26
+   ],
+   "mcnemar_p": 0.36629400670329104,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "gpt-6.2-sol - claude-sonnet-5-5": {
+   "dBA": 0.0882,
+   "dBA_ci": [
+    0.0248,
+    0.1504
+   ],
+   "boot_p": 0.006,
+   "dAcc": 0.087,
+   "discordant": [
+    58,
+    32
+   ],
+   "mcnemar_p": 0.008045928133225098,
+   "holm_boot_p": 0.078,
+   "holm_mcnemar_p": 0.11264299386515138
+  },
+  "gpt-6.2-sol - grok-4.3": {
+   "dBA": 0.0901,
+   "dBA_ci": [
+    0.0241,
+    0.1557
+   ],
+   "boot_p": 0.0074,
+   "dAcc": 0.0903,
+   "discordant": [
+    63,
+    36
+   ],
+   "mcnemar_p": 0.008633586943417947,
+   "holm_boot_p": 0.0888,
+   "holm_mcnemar_p": 0.11264299386515138
+  },
+  "claude-opus-5-5 - grok-4.7": {
+   "dBA": 0.0681,
+   "dBA_ci": [
+    0.0078,
+    0.1292
+   ],
+   "boot_p": 0.028,
+   "dAcc": 0.0669,
+   "discordant": [
+    57,
+    37
+   ],
+   "mcnemar_p": 0.04945006525317994,
+   "holm_boot_p": 0.308,
+   "holm_mcnemar_p": 0.5439507177849793
+  },
+  "claude-opus-5-5 - gpt-6.1-sol": {
+   "dBA": -0.0213,
+   "dBA_ci": [
+    -0.0819,
+    0.0391
+   ],
+   "boot_p": 0.5012,
+   "dAcc": -0.0201,
+   "discordant": [
+    42,
+    48
+   ],
+   "mcnemar_p": 0.5984117182335187,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "claude-opus-5-5 - claude-sonnet-5-5": {
+   "dBA": 0.0405,
+   "dBA_ci": [
+    -0.0162,
+    0.0986
+   ],
+   "boot_p": 0.1602,
+   "dAcc": 0.0401,
+   "discordant": [
+    43,
+    31
+   ],
+   "mcnemar_p": 0.20067820312938578,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "claude-opus-5-5 - grok-4.3": {
+   "dBA": 0.0423,
+   "dBA_ci": [
+    -0.0261,
+    0.111
+   ],
+   "boot_p": 0.2242,
+   "dAcc": 0.0435,
+   "discordant": [
+    65,
+    52
+   ],
+   "mcnemar_p": 0.267182304990396,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "grok-4.7 - gpt-6.1-sol": {
+   "dBA": -0.0894,
+   "dBA_ci": [
+    -0.1477,
+    -0.0301
+   ],
+   "boot_p": 0.0028,
+   "dAcc": -0.087,
+   "discordant": [
+    37,
+    63
+   ],
+   "mcnemar_p": 0.012032975725363477,
+   "holm_boot_p": 0.0392,
+   "holm_mcnemar_p": 0.14439570870436172
+  },
+  "grok-4.7 - claude-sonnet-5-5": {
+   "dBA": -0.0276,
+   "dBA_ci": [
+    -0.0897,
+    0.0327
+   ],
+   "boot_p": 0.374,
+   "dAcc": -0.0268,
+   "discordant": [
+    39,
+    47
+   ],
+   "mcnemar_p": 0.45054757600159,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "grok-4.7 - grok-4.3": {
+   "dBA": -0.0258,
+   "dBA_ci": [
+    -0.0855,
+    0.0338
+   ],
+   "boot_p": 0.4038,
+   "dAcc": -0.0234,
+   "discordant": [
+    47,
+    54
+   ],
+   "mcnemar_p": 0.5507089135982718,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  },
+  "gpt-6.1-sol - claude-sonnet-5-5": {
+   "dBA": 0.0618,
+   "dBA_ci": [
+    0.0021,
+    0.1215
+   ],
+   "boot_p": 0.0442,
+   "dAcc": 0.0602,
+   "discordant": [
+    55,
+    37
+   ],
+   "mcnemar_p": 0.07576023576406506,
+   "holm_boot_p": 0.44200000000000006,
+   "holm_mcnemar_p": 0.6990057369494638
+  },
+  "gpt-6.1-sol - grok-4.3": {
+   "dBA": 0.0637,
+   "dBA_ci": [
+    -0.0019,
+    0.1267
+   ],
+   "boot_p": 0.056,
+   "dAcc": 0.0635,
+   "discordant": [
+    59,
+    40
+   ],
+   "mcnemar_p": 0.06990057369494637,
+   "holm_boot_p": 0.504,
+   "holm_mcnemar_p": 0.6990057369494638
+  },
+  "claude-sonnet-5-5 - grok-4.3": {
+   "dBA": 0.0018,
+   "dBA_ci": [
+    -0.065,
+    0.0699
+   ],
+   "boot_p": 0.9496,
+   "dAcc": 0.0033,
+   "discordant": [
+    58,
+    57
+   ],
+   "mcnemar_p": 1.0,
+   "holm_boot_p": 1.0,
+   "holm_mcnemar_p": 1.0
+  }
+ },
+ "irt": {
+  "rasch_main": {
+   "systems": [
+    "main:gpt-6.2-sol",
+    "main:claude-opus-5-5",
+    "main:grok-4.7",
+    "main:gpt-6.1-sol",
+    "main:claude-sonnet-5-5",
+    "main:grok-4.3"
+   ],
+   "theta": {
+    "main:gpt-6.2-sol": 0.499,
+    "main:claude-opus-5-5": 0.218,
+    "main:grok-4.7": -0.176,
+    "main:gpt-6.1-sol": 0.337,
+    "main:claude-sonnet-5-5": -0.019,
+    "main:grok-4.3": -0.039
+   },
+   "n_correct_hist": {
+    "0": 47,
+    "1": 34,
+    "2": 33,
+    "3": 43,
+    "4": 42,
+    "5": 50,
+    "6": 50
+   },
+   "b_all": [
+    299,
+    -0.003,
+    [
+     -2.186,
+     -1.171,
+     0.117,
+     1.391,
+     2.37
+    ]
+   ],
+   "b_by": {
+    "clear": {
+     "False": [
+      160,
+      0.025,
+      [
+       -2.186,
+       -1.171,
+       0.117,
+       1.391,
+       2.37
+      ]
+     ],
+     "True": [
+      139,
+      -0.035,
+      [
+       -2.186,
+       -1.171,
+       0.117,
+       1.391,
+       2.37
+      ]
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      -0.351,
+      [
+       -2.186,
+       -1.171,
+       -0.477,
+       0.707,
+       1.391
+      ]
+     ],
+     "Ligue 1": [
+      60,
+      0.433,
+      [
+       -1.171,
+       -0.477,
+       0.412,
+       1.391,
+       2.37
+      ]
+     ],
+     "Mic'd Up": [
+      5,
+      -0.839,
+      [
+       -1.78,
+       -1.171,
+       -0.477,
+       -0.477,
+       -0.121
+      ]
+     ],
+     "NHL": [
+      95,
+      0.022,
+      [
+       -2.186,
+       -2.186,
+       -0.477,
+       2.37,
+       2.37
+      ]
+     ],
+     "PRO": [
+      54,
+      -0.045,
+      [
+       -1.882,
+       -0.477,
+       0.117,
+       0.707,
+       1.391
+      ]
+     ],
+     "RFEF": [
+      33,
+      -0.123,
+      [
+       -2.186,
+       -1.171,
+       -0.477,
+       0.707,
+       1.391
+      ]
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      -0.111,
+      [
+       -1.171,
+       -1.171,
+       -0.477,
+       1.391,
+       1.391
+      ]
+     ],
+     "handball": [
+      37,
+      -0.047,
+      [
+       -1.577,
+       -0.477,
+       0.117,
+       0.707,
+       1.391
+      ]
+     ],
+     "nhl_gi": [
+      65,
+      0.105,
+      [
+       -2.186,
+       -2.186,
+       0.117,
+       2.37,
+       2.37
+      ]
+     ],
+     "nhl_kicking": [
+      30,
+      -0.159,
+      [
+       -2.186,
+       -2.186,
+       -0.824,
+       1.391,
+       2.37
+      ]
+     ],
+     "offside": [
+      12,
+      -0.051,
+      [
+       -1.102,
+       -0.477,
+       -0.477,
+       0.117,
+       1.263
+      ]
+     ],
+     "penalty": [
+      78,
+      -0.108,
+      [
+       -1.171,
+       -0.477,
+       0.117,
+       0.707,
+       1.391
+      ]
+     ],
+     "red": [
+      60,
+      0.162,
+      [
+       -2.186,
+       -1.171,
+       0.117,
+       1.391,
+       2.37
+      ]
+     ]
+    },
+    "n_views": {
+     "1": [
+      211,
+      0.095,
+      [
+       -2.186,
+       -1.171,
+       0.117,
+       1.391,
+       2.37
+      ]
+     ],
+     "2": [
+      88,
+      -0.236,
+      [
+       -2.186,
+       -1.171,
+       -0.18,
+       0.707,
+       1.391
+      ]
+     ]
+    },
+    "leak_reviewer_family": {
+     "Claude": [
+      138,
+      0.047,
+      [
+       -2.186,
+       -1.171,
+       0.117,
+       1.391,
+       2.37
+      ]
+     ],
+     "GPT": [
+      161,
+      -0.045,
+      [
+       -2.186,
+       -1.171,
+       0.117,
+       0.707,
+       2.37
+      ]
+     ]
+    }
+   },
+   "none_correct": [
+    "pvf_0696a96335",
+    "pvf_0a80848c01",
+    "pvf_0da2dfb960",
+    "pvf_0ed4453a36",
+    "pvf_127feb4873",
+    "pvf_150c137ee8",
+    "pvf_1c9de6ed63",
+    "pvf_1cb3e5b1da",
+    "pvf_1d0c6b4623",
+    "pvf_1dffcff768",
+    "pvf_31c67173a8",
+    "pvf_32aa6bdddf",
+    "pvf_3621ab6a75",
+    "pvf_36bb0b06c4",
+    "pvf_393b904793",
+    "pvf_3de354c814",
+    "pvf_3ec07ee979",
+    "pvf_49f3f20436",
+    "pvf_5438bd2d0b",
+    "pvf_6009e470c0",
+    "pvf_617fd31787",
+    "pvf_74fa750824",
+    "pvf_76fc33ae02",
+    "pvf_786f95e320",
+    "pvf_8664a76c72",
+    "pvf_87e2cde583",
+    "pvf_8ec26b0cb4",
+    "pvf_8f167d94df",
+    "pvf_912c64769a",
+    "pvf_9fd4fbb489",
+    "pvf_a152cfc7da",
+    "pvf_a4e6b2670e",
+    "pvf_a79c6d6498",
+    "pvf_b9cd157d43",
+    "pvf_ba72fcfd83",
+    "pvf_bb98516dee",
+    "pvf_cc1003afe7",
+    "pvf_cd9f828b45",
+    "pvf_cfe74ffc0d",
+    "pvf_d39cabe0e7",
+    "pvf_df1c41f783",
+    "pvf_df98278056",
+    "pvf_e739a8f860",
+    "pvf_ea13677664",
+    "pvf_ebae44609e",
+    "pvf_ed766ff020",
+    "pvf_f3ee0d90a1"
+   ],
+   "all_correct": 50,
+   "b_regression": {
+    "coef": {
+     "const": 0.139,
+     "clear": -0.025,
+     "two_views": -0.207,
+     "crop_frac": -0.93,
+     "src:Ligue 1": 0.652,
+     "src:Mic'd Up": -0.581,
+     "src:NHL": 0.322,
+     "src:PRO": 0.413,
+     "src:RFEF": 0.196,
+     "dom:handball": 0.027,
+     "dom:nhl_gi": 0.291,
+     "dom:nhl_kicking": 0.031,
+     "dom:offside": 0.113,
+     "dom:penalty": -0.012,
+     "dom:red": 0.153
+    },
+    "note": "rank-deficient terms (source and domain overlap) are least-squares minimum-norm"
+   },
+   "b": {
+    "pvf_024fd02767": -0.477,
+    "pvf_041d313850": -1.171,
+    "pvf_0450571143": 1.391,
+    "pvf_045fe2f54b": 1.391,
+    "pvf_04770a2729": -2.186,
+    "pvf_04ff8d1f50": 1.391,
+    "pvf_0695e86de5": -1.171,
+    "pvf_0696a96335": 2.37,
+    "pvf_06ab0c84c9": -0.477,
+    "pvf_0824fb6234": -2.186,
+    "pvf_09be0fca7c": -1.171,
+    "pvf_0a80848c01": 2.37,
+    "pvf_0ac4f79ba6": 0.117,
+    "pvf_0babd7b3ad": -0.477,
+    "pvf_0bd251712e": -2.186,
+    "pvf_0c35824b55": 0.707,
+    "pvf_0ce4f5a049": 1.391,
+    "pvf_0da2dfb960": 2.37,
+    "pvf_0ed4453a36": 2.37,
+    "pvf_0ef2edca34": -1.171,
+    "pvf_0fba06ee41": -2.186,
+    "pvf_1140aa9d62": -2.186,
+    "pvf_1205f01b65": 0.707,
+    "pvf_127feb4873": 2.37,
+    "pvf_13be1f2c48": 1.391,
+    "pvf_13ce820808": 0.707,
+    "pvf_150c137ee8": 2.37,
+    "pvf_15d05200f8": -0.477,
+    "pvf_175fc1b4ac": 0.707,
+    "pvf_17ae2d95a1": 0.117,
+    "pvf_189e197081": 0.117,
+    "pvf_19489213e9": -0.477,
+    "pvf_19dc140dce": 0.707,
+    "pvf_1a7d9b1f43": -0.477,
+    "pvf_1a922236b2": 0.117,
+    "pvf_1b66071b69": -2.186,
+    "pvf_1b7a8be62f": -0.477,
+    "pvf_1c3195dcb6": 0.117,
+    "pvf_1c9de6ed63": 2.37,
+    "pvf_1cb3e5b1da": 2.37,
+    "pvf_1d0c6b4623": 2.37,
+    "pvf_1d55262af9": -2.186,
+    "pvf_1ddcfcb124": -2.186,
+    "pvf_1dffcff768": 2.37,
+    "pvf_1fd3057b0e": -2.186,
+    "pvf_1ffe914bab": 1.391,
+    "pvf_204dab0d52": 0.707,
+    "pvf_20a23d6042": -1.171,
+    "pvf_21cd00ddc6": 1.391,
+    "pvf_23265bc664": 0.707,
+    "pvf_23bc8b8811": 0.117,
+    "pvf_23c6d78873": 0.707,
+    "pvf_24e9051b5a": 0.707,
+    "pvf_253dc32408": -0.477,
+    "pvf_25d646b30d": 0.117,
+    "pvf_276fd91bbd": 0.707,
+    "pvf_2912063dda": -1.171,
+    "pvf_29c1f4cab1": 1.391,
+    "pvf_2a07558699": -1.171,
+    "pvf_2cb4459845": 0.117,
+    "pvf_2d17836e7b": -1.171,
+    "pvf_2d43c11c3c": 1.391,
+    "pvf_2daec98be2": 0.117,
+    "pvf_2ea6b68eac": -2.186,
+    "pvf_2f9d84967c": -1.171,
+    "pvf_308e1e3ff3": 0.707,
+    "pvf_31c67173a8": 2.37,
+    "pvf_32003c4d4c": 1.391,
+    "pvf_32aa6bdddf": 2.37,
+    "pvf_32c757c773": 0.707,
+    "pvf_32fdab5597": -1.171,
+    "pvf_3621ab6a75": 2.37,
+    "pvf_36599737eb": -2.186,
+    "pvf_3664e9d04e": -2.186,
+    "pvf_36bb0b06c4": 2.37,
+    "pvf_38e79e3bb3": -0.477,
+    "pvf_390a0bbbc8": 0.707,
+    "pvf_393b904793": 2.37,
+    "pvf_3a14d088dd": 0.117,
+    "pvf_3cd1c5c272": -0.477,
+    "pvf_3da8c1d5c3": -2.186,
+    "pvf_3de354c814": 2.37,
+    "pvf_3df2474060": -1.171,
+    "pvf_3e395ef32c": 1.391,
+    "pvf_3ec07ee979": 2.37,
+    "pvf_3fb2396dfd": -1.171,
+    "pvf_4051bdb8a7": -0.477,
+    "pvf_415ecf713a": 0.117,
+    "pvf_43cc39b0a2": -2.186,
+    "pvf_44b58d4b3f": -0.477,
+    "pvf_4794a448a2": 0.707,
+    "pvf_49f3f20436": 2.37,
+    "pvf_4a4bcd0028": 1.391,
+    "pvf_4cfb8d44e9": 0.117,
+    "pvf_4ddafabf87": 0.707,
+    "pvf_4e14d86d47": -0.477,
+    "pvf_4e5b6ef72a": -2.186,
+    "pvf_4f14069c08": -0.477,
+    "pvf_534c6a2d10": -2.186,
+    "pvf_5382aa22df": 0.117,
+    "pvf_5438bd2d0b": 2.37,
+    "pvf_54d15e452c": -0.477,
+    "pvf_5555a81fa8": 0.117,
+    "pvf_558ba23540": -0.477,
+    "pvf_5605f151e5": 1.391,
+    "pvf_56b89d1262": -1.171,
+    "pvf_56bded897f": 0.707,
+    "pvf_5925fcb77f": -0.477,
+    "pvf_594326b86d": 1.391,
+    "pvf_5adf1f4fbc": 0.117,
+    "pvf_5b015df43e": -1.171,
+    "pvf_5b2d91659e": 0.117,
+    "pvf_5c5eb4e26d": -1.171,
+    "pvf_5f81c9e71e": -1.171,
+    "pvf_5fc4cf98b3": 0.117,
+    "pvf_6009e470c0": 2.37,
+    "pvf_6062791f31": -1.171,
+    "pvf_617fd31787": 2.37,
+    "pvf_620703d6ca": -2.186,
+    "pvf_62ae05df25": -2.186,
+    "pvf_6375e3dc16": 0.117,
+    "pvf_63cc459d44": 0.117,
+    "pvf_63e7a510fa": -2.186,
+    "pvf_6448100f86": 0.117,
+    "pvf_686d20d511": -1.171,
+    "pvf_68826e3142": -0.477,
+    "pvf_68d43d41c0": -2.186,
+    "pvf_6905aa2f11": 0.707,
+    "pvf_690858a78a": 0.707,
+    "pvf_692f3cc516": 0.707,
+    "pvf_695dd96c83": 1.391,
+    "pvf_6cf6be03a2": 0.707,
+    "pvf_6e33678a13": -2.186,
+    "pvf_6f6afae952": -1.171,
+    "pvf_7012d7b3bd": -1.171,
+    "pvf_72d647d5ef": -1.171,
+    "pvf_73e199cb7f": 1.391,
+    "pvf_74c0b5be90": 0.117,
+    "pvf_74fa750824": 2.37,
+    "pvf_76ca6dbda1": -2.186,
+    "pvf_76fc33ae02": 2.37,
+    "pvf_77f9b349cc": 1.391,
+    "pvf_786f95e320": 2.37,
+    "pvf_79cde6d23f": -2.186,
+    "pvf_7a513cbb28": 0.707,
+    "pvf_7a79c3af17": -1.171,
+    "pvf_7a7fda6dd1": -2.186,
+    "pvf_7ab5817d73": -0.477,
+    "pvf_7ac91d8c66": -1.171,
+    "pvf_7aee02bd3c": -0.477,
+    "pvf_7b86b6e57e": -1.171,
+    "pvf_7bf92d7f81": -1.171,
+    "pvf_802b551ff0": -0.477,
+    "pvf_812e35bdeb": 0.707,
+    "pvf_818265cebe": -0.477,
+    "pvf_82392739ef": -2.186,
+    "pvf_83462f3032": 0.707,
+    "pvf_846b49d100": 1.391,
+    "pvf_84ee5587f1": 1.391,
+    "pvf_866033d415": 1.391,
+    "pvf_8664a76c72": 2.37,
+    "pvf_86680d226a": -1.171,
+    "pvf_86df1542e4": 0.707,
+    "pvf_87e2cde583": 2.37,
+    "pvf_890f19a55f": 0.707,
+    "pvf_8912415c4b": 0.117,
+    "pvf_8942668c5b": -2.186,
+    "pvf_89443e3a28": -0.477,
+    "pvf_8d03074516": 1.391,
+    "pvf_8e368d8ec4": -1.171,
+    "pvf_8ec26b0cb4": 2.37,
+    "pvf_8f167d94df": 2.37,
+    "pvf_8f9d217665": 1.391,
+    "pvf_90771ec302": -2.186,
+    "pvf_9125be8c09": -1.171,
+    "pvf_91283f55dc": -2.186,
+    "pvf_912c64769a": 2.37,
+    "pvf_972e80ea47": 0.117,
+    "pvf_9a3a368081": -0.477,
+    "pvf_9af1c72b95": -1.171,
+    "pvf_9b38e7044a": -1.171,
+    "pvf_9c2543ec9f": 1.391,
+    "pvf_9d14d5a248": 1.391,
+    "pvf_9d39a94bf5": -0.477,
+    "pvf_9dfd9c9f95": -1.171,
+    "pvf_9ef9c874e5": 0.707,
+    "pvf_9fd4fbb489": 2.37,
+    "pvf_a0b735654b": 0.117,
+    "pvf_a152cfc7da": 2.37,
+    "pvf_a18a254125": -2.186,
+    "pvf_a2841b190e": -2.186,
+    "pvf_a2d15d683b": 0.117,
+    "pvf_a2f4637893": -1.171,
+    "pvf_a3b58f1e98": -1.171,
+    "pvf_a4e6b2670e": 2.37,
+    "pvf_a54674db10": -0.477,
+    "pvf_a734dd9eb3": -1.171,
+    "pvf_a79c6d6498": 2.37,
+    "pvf_a7bb6894ce": -0.477,
+    "pvf_a9b0a7b90e": 0.117,
+    "pvf_abd3ca4c90": 1.391,
+    "pvf_ace1cf24aa": -1.171,
+    "pvf_adddb1bda9": -1.171,
+    "pvf_ae446c8904": -1.171,
+    "pvf_afef7615ba": -1.171,
+    "pvf_b07c891b78": 1.391,
+    "pvf_b2985e528b": -1.171,
+    "pvf_b44e1b6a35": -0.477,
+    "pvf_b58cd1e57d": -1.171,
+    "pvf_b5f25eacd9": -2.186,
+    "pvf_b6ac22c267": -0.477,
+    "pvf_b6bab285da": 0.117,
+    "pvf_b6e458d91e": 0.707,
+    "pvf_b768b2b2b4": 0.707,
+    "pvf_b857a92627": 1.391,
+    "pvf_b8cade9295": -2.186,
+    "pvf_b9cd157d43": 2.37,
+    "pvf_b9dc0d21bd": -2.186,
+    "pvf_ba72fcfd83": 2.37,
+    "pvf_bb8c44a821": -0.477,
+    "pvf_bb98516dee": 2.37,
+    "pvf_bba6dd04f7": -1.171,
+    "pvf_bc10a3c8a1": 1.391,
+    "pvf_be4c51c542": -2.186,
+    "pvf_be58f2ea49": 0.117,
+    "pvf_bee8bb2d82": 1.391,
+    "pvf_c2a31803a6": -2.186,
+    "pvf_c2b1b7fbbf": 0.117,
+    "pvf_c3d312be46": -0.477,
+    "pvf_c443a0a12c": -0.477,
+    "pvf_c601516976": -2.186,
+    "pvf_c61949f872": -0.477,
+    "pvf_c72ecca0f3": 1.391,
+    "pvf_c74582c2c9": -1.171,
+    "pvf_c7c80bd75f": -0.477,
+    "pvf_c7ded9afb9": 0.117,
+    "pvf_c95b35f4f6": -1.171,
+    "pvf_ca17c5f347": -2.186,
+    "pvf_cb70003506": -0.477,
+    "pvf_cc1003afe7": 2.37,
+    "pvf_cd711a88e9": 0.117,
+    "pvf_cd9f828b45": 2.37,
+    "pvf_ce783af776": -1.171,
+    "pvf_ce93b62974": 0.707,
+    "pvf_cfe74ffc0d": 2.37,
+    "pvf_cfe8bebadc": -2.186,
+    "pvf_cff71e8599": 1.391,
+    "pvf_d0b649b6ba": 0.707,
+    "pvf_d23f84b2bb": 0.117,
+    "pvf_d39cabe0e7": 2.37,
+    "pvf_d4dc4c1f46": -2.186,
+    "pvf_d549c64178": 0.117,
+    "pvf_d5c1e58973": -2.186,
+    "pvf_d5e6645d1e": 0.117,
+    "pvf_d6c3b7accc": -2.186,
+    "pvf_d79b8821e5": 0.117,
+    "pvf_d8fe14a4d5": -1.171,
+    "pvf_db55e7f94f": 1.391,
+    "pvf_db9739d355": -2.186,
+    "pvf_dbaff3c6b9": -2.186,
+    "pvf_dbdff879a7": 1.391,
+    "pvf_dc1b4d42f3": -0.477,
+    "pvf_dc3db065b7": -2.186,
+    "pvf_df1c41f783": 2.37,
+    "pvf_df98278056": 2.37,
+    "pvf_dfe3c81ed2": -1.171,
+    "pvf_e0c16fa34c": -0.477,
+    "pvf_e0d487b4c0": 0.117,
+    "pvf_e11cc042d9": -1.171,
+    "pvf_e1c61047bb": 0.707,
+    "pvf_e241140bbc": 1.391,
+    "pvf_e34479d53b": -2.186,
+    "pvf_e54c6d7a23": 0.117,
+    "pvf_e54ff86046": -1.171,
+    "pvf_e739a8f860": 2.37,
+    "pvf_e8685f8b81": -2.186,
+    "pvf_e8722ea0ad": -0.477,
+    "pvf_e8981b15cf": 0.117,
+    "pvf_e9df4ebbf8": -0.477,
+    "pvf_ea13677664": 2.37,
+    "pvf_ea3921a436": -0.477,
+    "pvf_ebae44609e": 2.37,
+    "pvf_ec0b13ee61": -1.171,
+    "pvf_ec821fa65f": -0.477,
+    "pvf_ed555c7c2b": -2.186,
+    "pvf_ed5c382a0b": -2.186,
+    "pvf_ed766ff020": 2.37,
+    "pvf_edde852c61": 0.117,
+    "pvf_eff034a635": -2.186,
+    "pvf_f04361802b": -0.477,
+    "pvf_f3ee0d90a1": 2.37,
+    "pvf_f746e41f68": 0.707,
+    "pvf_f8e3b37ea7": 0.117,
+    "pvf_fa96b9f032": 0.117,
+    "pvf_fc62d372f5": -2.186,
+    "pvf_fd721384af": -1.171,
+    "pvf_fde3315153": 0.707,
+    "pvf_ffb81cc16d": 0.117,
+    "pvf_ffec6f5528": 0.117
+   }
+  },
+  "rasch_main_plus_text": {
+   "systems": [
+    "main:gpt-6.2-sol",
+    "main:claude-opus-5-5",
+    "main:grok-4.7",
+    "main:gpt-6.1-sol",
+    "main:claude-sonnet-5-5",
+    "main:grok-4.3",
+    "text:gpt-6.2-sol",
+    "text:claude-opus-5-5",
+    "text:grok-4.7",
+    "text:gpt-6.1-sol",
+    "text:claude-sonnet-5-5",
+    "text:grok-4.3"
+   ],
+   "theta": {
+    "main:gpt-6.2-sol": 0.624,
+    "main:claude-opus-5-5": 0.289,
+    "main:grok-4.7": -0.187,
+    "main:gpt-6.1-sol": 0.432,
+    "main:claude-sonnet-5-5": 0.003,
+    "main:grok-4.3": -0.02,
+    "text:gpt-6.2-sol": -0.092,
+    "text:claude-opus-5-5": -0.044,
+    "text:grok-4.7": -0.092,
+    "text:gpt-6.1-sol": -0.092,
+    "text:claude-sonnet-5-5": -0.044,
+    "text:grok-4.3": -0.092
+   },
+   "n_correct_hist": {
+    "0": 42,
+    "1": 26,
+    "2": 24,
+    "3": 20,
+    "4": 19,
+    "5": 12,
+    "6": 15,
+    "7": 8,
+    "8": 11,
+    "9": 21,
+    "10": 19,
+    "11": 40,
+    "12": 42
+   },
+   "b_all": [
+    299,
+    -0.002,
+    [
+     -2.762,
+     -1.924,
+     0.051,
+     1.477,
+     2.848
+    ]
+   ],
+   "b_by": {
+    "clear": {
+     "False": [
+      160,
+      -0.014,
+      [
+       -2.762,
+       -1.924,
+       0.051,
+       1.477,
+       2.848
+      ]
+     ],
+     "True": [
+      139,
+      0.011,
+      [
+       -2.762,
+       -1.924,
+       0.051,
+       1.477,
+       2.187
+      ]
+     ]
+    },
+    "source": {
+     "Clear Line": [
+      52,
+      -0.247,
+      [
+       -1.924,
+       -1.058,
+       -0.106,
+       0.693,
+       1.054
+      ]
+     ],
+     "Ligue 1": [
+      60,
+      0.476,
+      [
+       -1.924,
+       -0.952,
+       0.693,
+       2.021,
+       2.848
+      ]
+     ],
+     "Mic'd Up": [
+      5,
+      -0.577,
+      [
+       -2.427,
+       -1.924,
+       0.051,
+       0.693,
+       0.91
+      ]
+     ],
+     "NHL": [
+      95,
+      -0.067,
+      [
+       -2.762,
+       -2.762,
+       -1.376,
+       2.848,
+       2.848
+      ]
+     ],
+     "PRO": [
+      54,
+      0.198,
+      [
+       -1.924,
+       -0.952,
+       0.693,
+       1.477,
+       2.021
+      ]
+     ],
+     "RFEF": [
+      33,
+      -0.541,
+      [
+       -2.595,
+       -1.924,
+       -0.952,
+       0.365,
+       2.021
+      ]
+     ]
+    },
+    "domain": {
+     "goalfoul": [
+      17,
+      0.086,
+      [
+       -1.924,
+       -1.924,
+       0.693,
+       2.021,
+       2.021
+      ]
+     ],
+     "handball": [
+      37,
+      0.143,
+      [
+       -1.924,
+       -1.376,
+       0.693,
+       1.477,
+       1.695
+      ]
+     ],
+     "nhl_gi": [
+      65,
+      0.037,
+      [
+       -2.762,
+       -2.762,
+       -0.952,
+       2.848,
+       2.848
+      ]
+     ],
+     "nhl_kicking": [
+      30,
+      -0.291,
+      [
+       -2.762,
+       -2.762,
+       -1.65,
+       2.021,
+       2.848
+      ]
+     ],
+     "offside": [
+      12,
+      -0.007,
+      [
+       -0.591,
+       -0.345,
+       0.051,
+       0.365,
+       0.365
+      ]
+     ],
+     "penalty": [
+      78,
+      -0.256,
+      [
+       -1.54,
+       -0.952,
+       -0.263,
+       0.693,
+       1.054
+      ]
+     ],
+     "red": [
+      60,
+      0.316,
+      [
+       -2.762,
+       -1.924,
+       0.874,
+       2.021,
+       2.848
+      ]
+     ]
+    },
+    "n_views": {
+     "1": [
+      211,
+      0.095,
+      [
+       -2.762,
+       -1.924,
+       0.051,
+       1.749,
+       2.848
+      ]
+     ],
+     "2": [
+      88,
+      -0.236,
+      [
+       -2.762,
+       -1.924,
+       -0.263,
+       1.477,
+       2.021
+      ]
+     ]
+    },
+    "leak_reviewer_family": {
+     "Claude": [
+      138,
+      0.013,
+      [
+       -2.762,
+       -1.924,
+       0.051,
+       1.885,
+       2.848
+      ]
+     ],
+     "GPT": [
+      161,
+      -0.016,
+      [
+       -2.762,
+       -1.924,
+       0.051,
+       1.477,
+       2.848
+      ]
+     ]
+    }
+   },
+   "none_correct": [
+    "pvf_0696a96335",
+    "pvf_0a80848c01",
+    "pvf_0ed4453a36",
+    "pvf_127feb4873",
+    "pvf_150c137ee8",
+    "pvf_1c9de6ed63",
+    "pvf_1cb3e5b1da",
+    "pvf_1d0c6b4623",
+    "pvf_1dffcff768",
+    "pvf_31c67173a8",
+    "pvf_3621ab6a75",
+    "pvf_36bb0b06c4",
+    "pvf_393b904793",
+    "pvf_3de354c814",
+    "pvf_3ec07ee979",
+    "pvf_49f3f20436",
+    "pvf_5438bd2d0b",
+    "pvf_6009e470c0",
+    "pvf_617fd31787",
+    "pvf_74fa750824",
+    "pvf_76fc33ae02",
+    "pvf_786f95e320",
+    "pvf_8664a76c72",
+    "pvf_87e2cde583",
+    "pvf_8ec26b0cb4",
+    "pvf_8f167d94df",
+    "pvf_912c64769a",
+    "pvf_9fd4fbb489",
+    "pvf_a152cfc7da",
+    "pvf_a4e6b2670e",
+    "pvf_a79c6d6498",
+    "pvf_b9cd157d43",
+    "pvf_ba72fcfd83",
+    "pvf_cd9f828b45",
+    "pvf_cfe74ffc0d",
+    "pvf_d39cabe0e7",
+    "pvf_df1c41f783",
+    "pvf_df98278056",
+    "pvf_e739a8f860",
+    "pvf_ea13677664",
+    "pvf_ebae44609e",
+    "pvf_ed766ff020"
+   ],
+   "all_correct": 42,
+   "b_regression": {
+    "coef": {
+     "const": 0.642,
+     "clear": 0.104,
+     "two_views": -0.246,
+     "crop_frac": -0.878,
+     "src:Ligue 1": 0.465,
+     "src:Mic'd Up": -0.676,
+     "src:NHL": -0.124,
+     "src:PRO": 0.64,
+     "src:RFEF": -0.52,
+     "dom:handball": -0.141,
+     "dom:nhl_gi": 0.092,
+     "dom:nhl_kicking": -0.216,
+     "dom:offside": -0.244,
+     "dom:penalty": -0.765,
+     "dom:red": -0.15
+    },
+    "note": "rank-deficient terms (source and domain overlap) are least-squares minimum-norm"
+   },
+   "b": {
+    "pvf_024fd02767": -1.376,
+    "pvf_041d313850": -1.924,
+    "pvf_0450571143": 2.021,
+    "pvf_045fe2f54b": 2.021,
+    "pvf_04770a2729": 0.051,
+    "pvf_04ff8d1f50": 2.021,
+    "pvf_0695e86de5": -1.924,
+    "pvf_0696a96335": 2.848,
+    "pvf_06ab0c84c9": 0.693,
+    "pvf_0824fb6234": -2.762,
+    "pvf_09be0fca7c": 0.365,
+    "pvf_0a80848c01": 2.848,
+    "pvf_0ac4f79ba6": 1.054,
+    "pvf_0babd7b3ad": 0.693,
+    "pvf_0bd251712e": -2.762,
+    "pvf_0c35824b55": -0.591,
+    "pvf_0ce4f5a049": -0.263,
+    "pvf_0da2dfb960": 0.051,
+    "pvf_0ed4453a36": 2.848,
+    "pvf_0ef2edca34": -1.924,
+    "pvf_0fba06ee41": -2.762,
+    "pvf_1140aa9d62": -2.762,
+    "pvf_1205f01b65": -0.591,
+    "pvf_127feb4873": 2.848,
+    "pvf_13be1f2c48": 2.021,
+    "pvf_13ce820808": 1.477,
+    "pvf_150c137ee8": 2.848,
+    "pvf_15d05200f8": -1.376,
+    "pvf_175fc1b4ac": 1.477,
+    "pvf_17ae2d95a1": -0.952,
+    "pvf_189e197081": 1.054,
+    "pvf_19489213e9": 0.693,
+    "pvf_19dc140dce": 1.477,
+    "pvf_1a7d9b1f43": -1.376,
+    "pvf_1a922236b2": 1.054,
+    "pvf_1b66071b69": -2.762,
+    "pvf_1b7a8be62f": 0.051,
+    "pvf_1c3195dcb6": -0.952,
+    "pvf_1c9de6ed63": 2.848,
+    "pvf_1cb3e5b1da": 2.848,
+    "pvf_1d0c6b4623": 2.848,
+    "pvf_1d55262af9": -2.762,
+    "pvf_1ddcfcb124": -2.762,
+    "pvf_1dffcff768": 2.848,
+    "pvf_1fd3057b0e": 0.051,
+    "pvf_1ffe914bab": 0.365,
+    "pvf_204dab0d52": -0.591,
+    "pvf_20a23d6042": -1.924,
+    "pvf_21cd00ddc6": 2.021,
+    "pvf_23265bc664": 1.477,
+    "pvf_23bc8b8811": -0.952,
+    "pvf_23c6d78873": 1.477,
+    "pvf_24e9051b5a": -0.591,
+    "pvf_253dc32408": 0.693,
+    "pvf_25d646b30d": 1.054,
+    "pvf_276fd91bbd": 1.477,
+    "pvf_2912063dda": 0.365,
+    "pvf_29c1f4cab1": 2.021,
+    "pvf_2a07558699": -1.924,
+    "pvf_2cb4459845": -0.952,
+    "pvf_2d17836e7b": -1.924,
+    "pvf_2d43c11c3c": 2.021,
+    "pvf_2daec98be2": 0.365,
+    "pvf_2ea6b68eac": -2.762,
+    "pvf_2f9d84967c": -1.924,
+    "pvf_308e1e3ff3": 1.477,
+    "pvf_31c67173a8": 2.848,
+    "pvf_32003c4d4c": 2.021,
+    "pvf_32aa6bdddf": 0.051,
+    "pvf_32c757c773": 1.477,
+    "pvf_32fdab5597": 0.365,
+    "pvf_3621ab6a75": 2.848,
+    "pvf_36599737eb": -2.762,
+    "pvf_3664e9d04e": -2.762,
+    "pvf_36bb0b06c4": 2.848,
+    "pvf_38e79e3bb3": 0.693,
+    "pvf_390a0bbbc8": 1.477,
+    "pvf_393b904793": 2.848,
+    "pvf_3a14d088dd": 1.054,
+    "pvf_3cd1c5c272": -1.376,
+    "pvf_3da8c1d5c3": -2.762,
+    "pvf_3de354c814": 2.848,
+    "pvf_3df2474060": -1.924,
+    "pvf_3e395ef32c": 2.021,
+    "pvf_3ec07ee979": 2.848,
+    "pvf_3fb2396dfd": -1.924,
+    "pvf_4051bdb8a7": 0.693,
+    "pvf_415ecf713a": -0.952,
+    "pvf_43cc39b0a2": -2.762,
+    "pvf_44b58d4b3f": 0.693,
+    "pvf_4794a448a2": 1.477,
+    "pvf_49f3f20436": 2.848,
+    "pvf_4a4bcd0028": 2.021,
+    "pvf_4cfb8d44e9": -0.952,
+    "pvf_4ddafabf87": 1.477,
+    "pvf_4e14d86d47": 0.051,
+    "pvf_4e5b6ef72a": -2.762,
+    "pvf_4f14069c08": -1.376,
+    "pvf_534c6a2d10": -2.762,
+    "pvf_5382aa22df": -0.952,
+    "pvf_5438bd2d0b": 2.848,
+    "pvf_54d15e452c": 0.693,
+    "pvf_5555a81fa8": 1.054,
+    "pvf_558ba23540": 0.693,
+    "pvf_5605f151e5": 2.021,
+    "pvf_56b89d1262": -1.924,
+    "pvf_56bded897f": 1.477,
+    "pvf_5925fcb77f": 0.693,
+    "pvf_594326b86d": -0.263,
+    "pvf_5adf1f4fbc": -0.952,
+    "pvf_5b015df43e": -1.924,
+    "pvf_5b2d91659e": -0.952,
+    "pvf_5c5eb4e26d": -1.924,
+    "pvf_5f81c9e71e": -1.924,
+    "pvf_5fc4cf98b3": -0.952,
+    "pvf_6009e470c0": 2.848,
+    "pvf_6062791f31": -1.924,
+    "pvf_617fd31787": 2.848,
+    "pvf_620703d6ca": -2.762,
+    "pvf_62ae05df25": -2.762,
+    "pvf_6375e3dc16": -0.952,
+    "pvf_63cc459d44": 1.054,
+    "pvf_63e7a510fa": -2.762,
+    "pvf_6448100f86": 1.054,
+    "pvf_686d20d511": -1.924,
+    "pvf_68826e3142": -1.376,
+    "pvf_68d43d41c0": -2.762,
+    "pvf_6905aa2f11": -0.591,
+    "pvf_690858a78a": -0.591,
+    "pvf_692f3cc516": 1.477,
+    "pvf_695dd96c83": 2.021,
+    "pvf_6cf6be03a2": 1.477,
+    "pvf_6e33678a13": -2.762,
+    "pvf_6f6afae952": -1.924,
+    "pvf_7012d7b3bd": -1.924,
+    "pvf_72d647d5ef": -1.924,
+    "pvf_73e199cb7f": 2.021,
+    "pvf_74c0b5be90": -0.952,
+    "pvf_74fa750824": 2.848,
+    "pvf_76ca6dbda1": -2.762,
+    "pvf_76fc33ae02": 2.848,
+    "pvf_77f9b349cc": -0.263,
+    "pvf_786f95e320": 2.848,
+    "pvf_79cde6d23f": 0.051,
+    "pvf_7a513cbb28": 1.477,
+    "pvf_7a79c3af17": -1.924,
+    "pvf_7a7fda6dd1": -2.762,
+    "pvf_7ab5817d73": 0.693,
+    "pvf_7ac91d8c66": -1.924,
+    "pvf_7aee02bd3c": -1.376,
+    "pvf_7b86b6e57e": -0.263,
+    "pvf_7bf92d7f81": -1.924,
+    "pvf_802b551ff0": 0.693,
+    "pvf_812e35bdeb": -0.591,
+    "pvf_818265cebe": 0.693,
+    "pvf_82392739ef": -2.762,
+    "pvf_83462f3032": 1.477,
+    "pvf_846b49d100": 2.021,
+    "pvf_84ee5587f1": 2.021,
+    "pvf_866033d415": 2.021,
+    "pvf_8664a76c72": 2.848,
+    "pvf_86680d226a": -1.924,
+    "pvf_86df1542e4": 1.477,
+    "pvf_87e2cde583": 2.848,
+    "pvf_890f19a55f": 1.477,
+    "pvf_8912415c4b": 1.054,
+    "pvf_8942668c5b": -2.762,
+    "pvf_89443e3a28": -1.376,
+    "pvf_8d03074516": 2.021,
+    "pvf_8e368d8ec4": -1.924,
+    "pvf_8ec26b0cb4": 2.848,
+    "pvf_8f167d94df": 2.848,
+    "pvf_8f9d217665": 2.021,
+    "pvf_90771ec302": 0.051,
+    "pvf_9125be8c09": -1.924,
+    "pvf_91283f55dc": 0.051,
+    "pvf_912c64769a": 2.848,
+    "pvf_972e80ea47": 1.054,
+    "pvf_9a3a368081": 0.051,
+    "pvf_9af1c72b95": -0.952,
+    "pvf_9b38e7044a": -1.924,
+    "pvf_9c2543ec9f": -0.263,
+    "pvf_9d14d5a248": 2.021,
+    "pvf_9d39a94bf5": 0.693,
+    "pvf_9dfd9c9f95": 0.365,
+    "pvf_9ef9c874e5": -0.591,
+    "pvf_9fd4fbb489": 2.848,
+    "pvf_a0b735654b": 1.054,
+    "pvf_a152cfc7da": 2.848,
+    "pvf_a18a254125": -2.762,
+    "pvf_a2841b190e": 0.051,
+    "pvf_a2d15d683b": -0.952,
+    "pvf_a2f4637893": 0.365,
+    "pvf_a3b58f1e98": -1.924,
+    "pvf_a4e6b2670e": 2.848,
+    "pvf_a54674db10": -0.591,
+    "pvf_a734dd9eb3": 0.365,
+    "pvf_a79c6d6498": 2.848,
+    "pvf_a7bb6894ce": 0.693,
+    "pvf_a9b0a7b90e": 1.054,
+    "pvf_abd3ca4c90": 2.021,
+    "pvf_ace1cf24aa": -1.924,
+    "pvf_adddb1bda9": -1.924,
+    "pvf_ae446c8904": -1.924,
+    "pvf_afef7615ba": -1.924,
+    "pvf_b07c891b78": -0.263,
+    "pvf_b2985e528b": -1.924,
+    "pvf_b44e1b6a35": 0.693,
+    "pvf_b58cd1e57d": -1.924,
+    "pvf_b5f25eacd9": -2.762,
+    "pvf_b6ac22c267": -1.376,
+    "pvf_b6bab285da": -0.952,
+    "pvf_b6e458d91e": 1.477,
+    "pvf_b768b2b2b4": 1.477,
+    "pvf_b857a92627": 2.021,
+    "pvf_b8cade9295": -2.762,
+    "pvf_b9cd157d43": 2.848,
+    "pvf_b9dc0d21bd": -2.762,
+    "pvf_ba72fcfd83": 2.848,
+    "pvf_bb8c44a821": -1.376,
+    "pvf_bb98516dee": 0.051,
+    "pvf_bba6dd04f7": -1.924,
+    "pvf_bc10a3c8a1": 2.021,
+    "pvf_be4c51c542": -2.762,
+    "pvf_be58f2ea49": 1.054,
+    "pvf_bee8bb2d82": -0.263,
+    "pvf_c2a31803a6": 0.051,
+    "pvf_c2b1b7fbbf": 1.054,
+    "pvf_c3d312be46": -1.376,
+    "pvf_c443a0a12c": -1.376,
+    "pvf_c601516976": 0.051,
+    "pvf_c61949f872": -0.591,
+    "pvf_c72ecca0f3": 2.021,
+    "pvf_c74582c2c9": -1.924,
+    "pvf_c7c80bd75f": 0.693,
+    "pvf_c7ded9afb9": 0.365,
+    "pvf_c95b35f4f6": 0.365,
+    "pvf_ca17c5f347": -2.762,
+    "pvf_cb70003506": -1.376,
+    "pvf_cc1003afe7": 0.693,
+    "pvf_cd711a88e9": -0.952,
+    "pvf_cd9f828b45": 2.848,
+    "pvf_ce783af776": -1.924,
+    "pvf_ce93b62974": 1.477,
+    "pvf_cfe74ffc0d": 2.848,
+    "pvf_cfe8bebadc": -2.762,
+    "pvf_cff71e8599": -0.263,
+    "pvf_d0b649b6ba": 1.477,
+    "pvf_d23f84b2bb": 1.054,
+    "pvf_d39cabe0e7": 2.848,
+    "pvf_d4dc4c1f46": -2.762,
+    "pvf_d549c64178": 1.054,
+    "pvf_d5c1e58973": -2.762,
+    "pvf_d5e6645d1e": -0.952,
+    "pvf_d6c3b7accc": -2.762,
+    "pvf_d79b8821e5": -0.952,
+    "pvf_d8fe14a4d5": -1.924,
+    "pvf_db55e7f94f": 2.021,
+    "pvf_db9739d355": -2.762,
+    "pvf_dbaff3c6b9": -2.762,
+    "pvf_dbdff879a7": 2.021,
+    "pvf_dc1b4d42f3": -1.376,
+    "pvf_dc3db065b7": -2.762,
+    "pvf_df1c41f783": 2.848,
+    "pvf_df98278056": 2.848,
+    "pvf_dfe3c81ed2": -1.924,
+    "pvf_e0c16fa34c": 0.693,
+    "pvf_e0d487b4c0": -0.952,
+    "pvf_e11cc042d9": 0.365,
+    "pvf_e1c61047bb": 1.477,
+    "pvf_e241140bbc": 2.021,
+    "pvf_e34479d53b": -2.762,
+    "pvf_e54c6d7a23": -0.952,
+    "pvf_e54ff86046": -1.924,
+    "pvf_e739a8f860": 2.848,
+    "pvf_e8685f8b81": -2.762,
+    "pvf_e8722ea0ad": -1.376,
+    "pvf_e8981b15cf": 1.054,
+    "pvf_e9df4ebbf8": -1.376,
+    "pvf_ea13677664": 2.848,
+    "pvf_ea3921a436": -1.376,
+    "pvf_ebae44609e": 2.848,
+    "pvf_ec0b13ee61": -1.924,
+    "pvf_ec821fa65f": -1.376,
+    "pvf_ed555c7c2b": -2.762,
+    "pvf_ed5c382a0b": -2.762,
+    "pvf_ed766ff020": 2.848,
+    "pvf_edde852c61": 1.054,
+    "pvf_eff034a635": -2.762,
+    "pvf_f04361802b": -1.376,
+    "pvf_f3ee0d90a1": 0.051,
+    "pvf_f746e41f68": -0.591,
+    "pvf_f8e3b37ea7": -0.952,
+    "pvf_fa96b9f032": 1.054,
+    "pvf_fc62d372f5": -2.762,
+    "pvf_fd721384af": -1.924,
+    "pvf_fde3315153": 1.477,
+    "pvf_ffb81cc16d": 0.365,
+    "pvf_ffec6f5528": 1.054
+   }
+  }
+ },
+ "run1_vs_run2": {
+  "gpt-6.2-sol": {
+   "BA_run1": 0.6,
+   "BA_run2": 0.5897,
+   "dBA": -0.0103,
+   "dBA_ci": [
+    -0.0414,
+    0.0208
+   ],
+   "boot_p": 0.5132,
+   "dAcc": -0.01,
+   "discordant": [
+    10,
+    13
+   ],
+   "mcnemar_p": 0.6776394844055176,
+   "p_yes_inconsistent_run1": 35,
+   "agreement": 0.9231
+  },
+  "claude-sonnet-5-5": {
+   "BA_run1": 0.4781,
+   "BA_run2": 0.5015,
+   "dBA": 0.0234,
+   "dBA_ci": [
+    -0.0201,
+    0.0664
+   ],
+   "boot_p": 0.2932,
+   "dAcc": 0.0234,
+   "discordant": [
+    24,
+    17
+   ],
+   "mcnemar_p": 0.34888887944907765,
+   "p_yes_inconsistent_run1": 0,
+   "agreement": 0.8629
+  },
+  "grok-4.3": {
+   "BA_run1": 0.4763,
+   "BA_run2": 0.4996,
+   "dBA": 0.0233,
+   "dBA_ci": [
+    -0.034,
+    0.0795
+   ],
+   "boot_p": 0.428,
+   "dAcc": 0.0234,
+   "discordant": [
+    39,
+    32
+   ],
+   "mcnemar_p": 0.4766877934342755,
+   "p_yes_inconsistent_run1": 0,
+   "agreement": 0.7625
+  }
+ },
+ "tokens": {
+  "gpt-6.2-sol": {
+   "main_attempts": 302,
+   "main_input": 5616285,
+   "main_output": 52870,
+   "main_reasoning": 33961,
+   "text_attempts": 303,
+   "text_input": 1666722,
+   "text_output": 15611,
+   "text_reasoning": 0,
+   "probe_attempts": 331,
+   "probe_input": 5595651,
+   "probe_output": 249304,
+   "probe_reasoning": 226839,
+   "input_total": 12878658,
+   "output_total": 317785,
+   "reasoning_total": 260800
+  },
+  "claude-opus-5-5": {
+   "main_attempts": 300,
+   "main_input": 4636681,
+   "main_output": 109811,
+   "main_reasoning": 75086,
+   "text_attempts": 303,
+   "text_input": 216333,
+   "text_output": 33909,
+   "text_reasoning": 0,
+   "probe_attempts": 300,
+   "probe_input": 4632842,
+   "probe_output": 168601,
+   "probe_reasoning": 138865,
+   "input_total": 9485856,
+   "output_total": 312321,
+   "reasoning_total": 213951
+  },
+  "grok-4.7": {
+   "main_attempts": 413,
+   "main_input": 4660714,
+   "main_output": 265846,
+   "main_reasoning": 249052,
+   "text_attempts": 301,
+   "text_input": 1043802,
+   "text_output": 198736,
+   "text_reasoning": 183351,
+   "probe_attempts": 571,
+   "probe_input": 4588884,
+   "probe_output": 409306,
+   "probe_reasoning": 389688,
+   "input_total": 10293400,
+   "output_total": 873888,
+   "reasoning_total": 822091
+  },
+  "gpt-6.1-sol": {
+   "main_attempts": 299,
+   "main_input": 5258083,
+   "main_output": 38888,
+   "main_reasoning": 15401,
+   "text_attempts": 299,
+   "text_input": 1308520,
+   "text_output": 25926,
+   "text_reasoning": 6210,
+   "probe_attempts": 300,
+   "probe_input": 5253217,
+   "probe_output": 155613,
+   "probe_reasoning": 136186,
+   "input_total": 11819820,
+   "output_total": 220427,
+   "reasoning_total": 157797
+  },
+  "claude-sonnet-5-5": {
+   "main_attempts": 299,
+   "main_input": 4636681,
+   "main_output": 37533,
+   "main_reasoning": 0,
+   "text_attempts": 299,
+   "text_input": 216333,
+   "text_output": 32898,
+   "text_reasoning": 0,
+   "probe_attempts": 299,
+   "probe_input": 4632842,
+   "probe_output": 34569,
+   "probe_reasoning": 0,
+   "input_total": 9485856,
+   "output_total": 105000,
+   "reasoning_total": 0
+  },
+  "grok-4.3": {
+   "main_attempts": 300,
+   "main_input": 4260946,
+   "main_output": 452601,
+   "main_reasoning": 436386,
+   "text_attempts": 299,
+   "text_input": 654705,
+   "text_output": 231130,
+   "text_reasoning": 218369,
+   "probe_attempts": 305,
+   "probe_input": 4255683,
+   "probe_output": 501896,
+   "probe_reasoning": 482341,
+   "input_total": 9171334,
+   "output_total": 1185627,
+   "reasoning_total": 1137096
+  }
+ },
+ "baselines": {
+  "majority_BA": 0.5,
+  "majority_acc": 0.505,
+  "on_ice_NHL_acc": 0.5263,
+  "on_ice_NHL_BA": 0.5875,
+  "text_arm_label": "prior-only baseline: the same question with no frames (football question text is constant within a domain)"
+ }
+}
