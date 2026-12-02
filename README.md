@@ -2,7 +2,7 @@
 
 **Can a model referee?** RefBench asks frontier models to make 299 real refereeing calls in football and ice hockey from a few seconds of broadcast frames. The answer key for every item is the official ruling body's verdict on that incident.
 
-Write-up: [randyxian.com/blog/refbench](https://www.randyxian.com/blog/refbench)
+Write-up: [randyxian.com/blog/refbench](https://www.randyxian.com/blog/refbench) · Data: [GitHub](https://github.com/randyxian08/refbench) and [Hugging Face](https://huggingface.co/datasets/Randyxian/refbench)
 
 ## Leaderboard (run 2)
 
